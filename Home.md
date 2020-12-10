@@ -47,11 +47,6 @@ Reporting Issues
 To report issues in the Wiki please send an email to: `dentos [at] amazon [dot] com`
 
 
-Weekly Meeting Summary
-----------------------
-
-Please reference to the wiki sidebar and look for the relevant dent_tsc_yyyymmdd file.
-
 [1]: https://www.kernel.org/doc/Documentation/networking/switchdev.txt
 [2]: https://www.dent.dev
 [3]: http://opennetlinux.org
