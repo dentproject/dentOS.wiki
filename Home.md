@@ -4,7 +4,6 @@
     1. [Features by Version](#features-by-version)
 3. [Software Licenses](#software-licenses)
 4. [Reporting Issues](#reporting-issues)
-5. [Weekly Meeting Summary](#weekly-meeting-summary)
 
 Motivation
 ----------
