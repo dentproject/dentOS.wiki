@@ -6,10 +6,8 @@ For detailed builder preparation and build process details please refer to [docs
 ### Build
 * Clone the dentOS repositories including all their sub-modules 
 * cd dentOS
-* docker/tools/onlbuilder -9
-* source setup.env
-* apt-cacher-ng
-* make arm64 (currently the only supported platform)
+* make docker
+* This will build both ARM64 and AMD64 images
 
 ### Installation
 * Use ONIE enabled platform to install the ONIE binary produced by the above build.
