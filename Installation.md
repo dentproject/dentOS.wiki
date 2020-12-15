@@ -1,7 +1,7 @@
 ## DENT build and install process
 
 DENT is built on top of the Open Network Linux (ONL) infrastructure.
-For detailed builder preparation and build process details please refer to [docs/Building.md](docs/Building.md)
+For detailed builder preparation and build process details please refer to [docs/Building.md](https://github.com/dentproject/dentOS/blob/master/docs/Building.md)
 
 ### Build
 * Clone the dentOS repositories including all their sub-modules 
