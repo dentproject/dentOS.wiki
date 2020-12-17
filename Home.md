@@ -37,8 +37,7 @@ DentOS
 
 | DentOS version             | Content                                                   | Supported Platforms                                          |
 |:--------------------------:|:----------------------------------------------------------|--------------------------------------------------------------- |
-| [1.0](1.0-Release-notes)   | Basic bridging TBD                                        | Delta TBD                                                    |
-| [1.1]                      | TBD                                                       | TBD                                                          |
+| [1.0](1.0-Release-notes)   | Please refer to “Arthur” Release (v1) Q4 2020 at [Roadmap][6] section | See [Supported platforms][7] section.                                                   |
 
 Software Licenses
 -----------------
@@ -57,4 +56,5 @@ To report issues in the Wiki please send an email to: `dentos [at] amazon [dot] 
 [3]: http://opennetlinux.org
 [4]: https://github.com/Mellanox/mlxsw/wiki
 [5]: https://github.com/Marvell-switching/Switchdev-prestera/wiki
-  
+[6]: https://dent.dev/dent-os
+[7]: https://github.com/dentproject/dentOS/wiki/1.0-Release-notes#supported-platforms
