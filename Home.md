@@ -28,7 +28,7 @@ For more information about the Marvell Switch/Router offload please refer to [ht
 SwitchDev based Open Networking Operating System (NOS)
 ------------------------------------------------------
 
-
+![Architecture view](pictures/dent_os_arch.png)
 
 DentOS
 ------
