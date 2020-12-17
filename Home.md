@@ -37,7 +37,7 @@ DentOS
 
 | DentOS version             | Content                                                   | Supported Platforms                                          |
 |:--------------------------:|:----------------------------------------------------------|--------------------------------------------------------------- |
-| [1.0](1.0-Release-notes)   | Please refer to “Arthur” Release (v1) Q4 2020 at [Roadmap][6] section | See [Supported platforms][7] section.                                                   |
+| [1.0](1.0-Release-notes)   | Please refer to “Arthur” Release (v1) Q4 2020 in the [Roadmap][6] section | See [Supported platforms][7] section.                                                   |
 
 Software Licenses
 -----------------
