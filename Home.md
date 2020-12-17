@@ -10,7 +10,7 @@ Motivation
 ----------
 
 dentOS is a switchdev based Networking Operating System (NOS) built on top of Open Network Linux.  
-dentOS is maintained by Amazon and was initially born to fulfill the Amazon retail store needs.
+dentOS is maintained by Dent Community and was initially born to fulfill the Amazon retail store needs.
 
 switchdev is an infrastructure in the Linux kernel which facilitates the
 offloading of the kernel's forwarding plane to capable ASICs.
