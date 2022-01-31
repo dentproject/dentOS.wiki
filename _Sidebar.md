@@ -3,5 +3,5 @@
 
 **[Dent OS Wiki]([[home]])**
 
-**Installation**
+**Documentation**
 * [[Installation]]
