@@ -15,3 +15,5 @@ The following table contains list of supported hardware:
 |10G|WNC|Marvell Aldrin 2|48x10G SFP+|v2|
 |1G|WNC|Marvell AC3X|48 x 1G with PoE+4 x 10G SFP+|v2|
 |1G|WNC|Marvell AC3X|48 x 1G, 4 x 10G SFP+|v2|
+|100G|Mellanox|Mellanox|48 x 10/25G, 8 x 100G|v2|
+|1G|NXP|NONE|6 x 1G, 1 x 10G|V2
