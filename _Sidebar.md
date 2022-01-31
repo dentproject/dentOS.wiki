@@ -5,7 +5,7 @@
 
 **Documentation**
 * [[Documentation Guide For Developers]]
-* [[System Requirements]
+* [[System Requirements]]
 * [[Building]]
 * [[Installation]]
 * [[Setup and Configuration]]
