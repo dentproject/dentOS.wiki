@@ -7,8 +7,8 @@ The following table contains list of supported hardware:
 |TN48M-P|1G+10G|DNI|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
 |TN48M|1G+10G|DNI|Marvell AC3X|48x1G + 4x10G SFP|v2|
 |AS5114|10G|Edgecore|Marvell Aldrin 2|48x10G SFP|v2|
-|AS4224-P|1G+10G|Edgecore|Marvell AC3X|48x1G + 4x10G SFP|v2|
-|AS4224|1G+10G|Edgecore|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
+|AS4224-P|1G+10G|Edgecore|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
+|AS4224|1G+10G|Edgecore|Marvell AC3X|48x1G + 4x10G SFP|v2|
 |QSD61-AOM-A-48|10G|WNC|Marvell Aldrin 2|48x10G SFP+|v2|
 |QSA72-AOM-A-48P|1G+10G|WNC|Marvell AC3X|48 x 1G PoE+4x10G SFP+|v2|
 |QSA62-AOM-A-48|1G+10G|WNC|Marvell AC3X|48 x 1G, 4 x 10G SFP+|v2|
