@@ -26,4 +26,4 @@ For more information about switchdev please refer to the kernel's Switchdev docu
 |DentOS Version |Content    |Supported platforms |
 |---------------|:----------|:-------------------|
 | 1.0 | "Arthur" Release feature list in the [Roadmap](https://dent.dev/dent-os/#Roadmap) section |  [Hardware](Hadrware.md) |
-| 2.0 | "B" Release feature list in the [Roadmap](https://dent.dev/dent-os/#Roadmap) section | [Hardware](Hadrware.md) |
+| 2.0 | "B" Release feature list in the [Roadmap](https://dent.dev/dent-os/#Roadmap) section | [Hardware](../Supported-Hardware) |
