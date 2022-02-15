@@ -4,8 +4,8 @@ The following table contains list of supported hardware:
 |---------|:---------|:----------|:---------|:-----------|:-------------|
 |TX4810|10G|DNI|Mellanox Spectrum|48x10G SFP|v2|
 |TN4810|10G|DNI|Marvell Aldrin 2|48x10G SFP|v2|
-|TN48M-P|1G+10G|DNI|Mellanox AC3X|48x1G PoE + 4x10G SFP|v2|
-|TN48M|1G+10G|DNI|Mellanox AC3X|48x1G + 4x10G SFP|v2|
+|TN48M-P|1G+10G|DNI|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
+|TN48M|1G+10G|DNI|Marvell AC3X|48x1G + 4x10G SFP|v2|
 |AS5114|10G|Edgecore|Marvell Aldrin 2|48x10G SFP|v2|
 |AS4224-P|1G+10G|Edgecore|Marvell AC3X|48x1G + 4x10G SFP|v2|
 |AS4224|1G+10G|Edgecore|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
