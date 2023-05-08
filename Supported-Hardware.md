@@ -1,16 +1,18 @@
 The following table contains list of supported hardware:
 
-|Device|Speed    |Vendor     |ASIC      |Description |dentOS release|
-|---------|:---------|:----------|:---------|:-----------|:-------------|
-|TX4810|10G|DNI|Mellanox Spectrum|48x10G SFP|v2|
-|TN4810|10G|DNI|Marvell Aldrin 2|48x10G SFP|v2|
-|TN48M-P|1G+10G|DNI|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
-|TN48M|1G+10G|DNI|Marvell AC3X|48x1G + 4x10G SFP|v2|
-|AS5114|10G|Edgecore|Marvell Aldrin 2|48x10G SFP|v2|
-|AS4224-P|1G+10G|Edgecore|Marvell AC3X|48x1G PoE + 4x10G SFP|v2|
-|AS4224|1G+10G|Edgecore|Marvell AC3X|48x1G + 4x10G SFP|v2|
-|QSD61-AOM-A-48|10G|WNC|Marvell Aldrin 2|48x10G SFP+|v2|
-|QSA72-AOM-A-48P|1G+10G|WNC|Marvell AC3X|48 x 1G PoE+4x10G SFP+|v2|
-|QSA62-AOM-A-48|1G+10G|WNC|Marvell AC3X|48 x 1G, 4 x 10G SFP+|v2|
-|SN2410|100G|Mellanox|Mellanox|48 x 10/25G, 8 x 100G|v2|
-|LS1043A|1G|NXP|NONE|6 x 1G, 1 x 10G|V2
+| Device             | Speed     | Vendor/Manufacturer | Description                | ASIC              | dentOS Release | qualified/suppoted | Additional Information                                                                                                                                 |
+| ------------ | ------------ | ------------- | --------------------------------- | ----------------- | -------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|TN48M-P| 1G +10G      | Delta               | 48x1G PoE  4x10G SFP                   | Marvell AC3X      | v3             | qualified          | [Datasheet](https://dent.dev/wp-content/uploads/sites/93/2021/09/1G-Access-Ethernet-Switch-Hardware-Platform-TN48M-P-DN-TN48M-DN-datasheet.pdf)        |
+|TN48M | 1G +10G      | Delta               | 48x1G  4x10G SFP                       | Marvell AC3X      | v3             | supported          | [Datasheet](https://dent.dev/wp-content/uploads/sites/93/2021/09/1G-Access-Ethernet-Switch-Hardware-Platform-TN48M-P-DN-TN48M-DN-datasheet.pdf)        |
+|TN4810| 10G          | Delta               | 48x10G SFP                             | Marvell Aldrin 2  | v3             | supported          | [Datasheet](https://dent.dev/wp-content/uploads/sites/93/2021/09/10G-Aggregation-Ethernet-Switch-Hardware-Platform-TN48M-P-DN-TN48M-DN-datasheet-.pdf) |
+|AS4224| 1G + 10G     | Edgecore            | 48x1G  4x10G SFP                       | Marvell AC3X      | v3             | qualified          | [Datasheet](https://stordirect.com/wp-content/uploads/woocommerce-products-data/product_documents/Edgecore_AS4224-52T_Datasheet.pdf)                   |
+|AS4224-P| 1G + 10G     | Edgecore            | 48x1G PoE + 4x10G SFP                  | Marvell AC3X      | v3             | supported          | [Datasheet](https://www.edge-core.com/_upload/images/2021-141-EPS100_AS4224-52T-DS-R06-20211209.pdf)                                                   |
+| AS5114 | 10G          | Edgecore            | 48x10G SFP                             | Marvell Aldrin 2  | v3             | qualified          | [Datasheet](https://www.edge-core.com/_upload/images/2021-140-EPS300_AS5114-48X-DS-R06-20211209.pdf)                                                   |
+| DE-B30GE6X1 | 1G, 2.5G+25G | Delta               | 32x1G PoE+  16x2.5G PoE++  6x25G SFP28 | Marvell AC5X      | v2             |                    | [Datasheet](http://dent.lfprojects.linuxfoundation.org/wp-content/uploads/sites/93/2023/02/DE-B30GE6X1-datasheet-Rev1.pdf)                             |
+|DE-B54GE6X2 | 1G, 2.5G+10G | Delta               | 16x1G PoE+ 8x2.5G PoE++ 6x10G SFP+     | Marvell AC5X      | v2             |                    | [Datasheet](http://dent.lfprojects.linuxfoundation.org/wp-content/uploads/sites/93/2023/02/DE-B54GE6X2-datasheet-Rev4.pdf)                             |
+| SN2410 |10G/25G+ 100G|Nvidia |48 x 10/25G, 8 x 100G|Mellanox Spectrum|v2|
+| LS1043A |1G + 10G|NXP |6 x 1G, 1 x 10G|None|v2|
+|TX4810 | 10G          | Delta               | 48x10G SFP                             | Mellanox Spectrum | V1             |End of support      | [Datasheet](https://dent.dev/wp-content/uploads/sites/93/2021/09/10G-Aggregation-Ethernet-Switch-Hardware-Platform-TN48M-P-DN-TN48M-DN-datasheet-.pdf) |
+|QSD61-AOM-A-48 | 1G           | WNC                 | 48 x 1G PoE+ 4 x 10G SFP+              | Marvell AC3X      | V1             |End of support|                                                                                                                                                        |
+|QSA72-AOM-A-48P | 1G           | WNC                 | 48 x 1G  4 x 10G SFP+                  | Marvell AC3X      | V1             |End of support|                                                                                                                                                        |
+|QSA62-AOM-A-48 | 10G          | WNC                 | 48 x 10G SFP+                          | Marvell Aldrin2   | V1             |End of support|                                                                                                                                                        |
