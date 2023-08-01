@@ -59,14 +59,62 @@ For instructions on how do download the ONIE source code and build an ONIE iso i
 ![8 will create the disk for use](https://github.com/dentproject/dentOS/assets/59847260/6265d0c5-faa3-4fae-bbb3-54c5dc3943ee)
 
 <p>
-  9 start the vm and login
+  9 start the vm and login to the console using telnet localhost 40031 and it will be in onie recovery now force off the virtual machine
 </p>
 
 ![9 start the vm and login](https://github.com/dentproject/dentOS/assets/59847260/943e1dc7-4aaf-4adc-9c0a-b95f2e9ec242)
 
 <p>
-  10 set the boot order 
+  10 <VMM window> set the boot order to boot from first HD then CDROM
 </p>
 
 ![10 set the boot order](https://github.com/dentproject/dentOS/assets/59847260/a53e5f3f-63d6-439b-a996-1cb01d3f69d5)
 
+<p>
+  11 change the disk type to SATA (onie wants this)
+</p>
+
+![11 change the disk type to SATA (onie wants this)](https://github.com/dentproject/dentOS/assets/59847260/320dabf2-42ca-4c24-906d-8738656c7beb)
+
+<p>
+  12 Re-mount the onie recovery iso on the cdrom
+</p>
+
+![12 Re-mount the onie recovery iso on the cdrom](https://github.com/dentproject/dentOS/assets/59847260/74132b8b-c742-4fa8-a0ba-efba137e8fdd)
+
+<p>
+  12+1 start the VM after it comes up and select “embed ONIE” from telnet console, if the prompt does not show then reboot from the onie recovery prompt
+</p>
+
+![12+1 start the VM](https://github.com/dentproject/dentOS/assets/59847260/1bf40a8b-9f4f-469f-841b-4387029b1df7)
+
+
+<p>
+  14 then reboot the onie once it installs onie on the HDD
+</p>
+
+![14 then reboot the onie once it installs onie on the HDD](https://github.com/dentproject/dentOS/assets/59847260/5cc19430-39ae-452a-bc06-19fa497a8a0e)
+
+<p>
+  15 now select “Install OS“
+</p>
+
+![15 now select Install OS](https://github.com/dentproject/dentOS/assets/59847260/34a68361-3e3f-442a-8142-288229abe042)
+
+<p>
+  16 run “onie-stop” to stop the discovery then install the OS using “onie-nos-install http://172.26.140.67/dentos/onie-installer-amd64
+</p>
+
+![16 install the OS using onie-nos-install](https://github.com/dentproject/dentOS/assets/59847260/6208162d-8143-4636-8e08-6cc3b531b022)
+
+<p>
+  17 Once installation is done, the OS will give the DENT login prompt
+</p>
+
+![17 Once installation is done, the OS will give the DENT login prompt](https://github.com/dentproject/dentOS/assets/59847260/d68ff18a-f08c-48b2-8d5a-37c1bb56be9b)
+
+<p>
+  18 DENT is now installed on this VM
+</p>
+
+![18 DENT is now installed on this VM](https://github.com/dentproject/dentOS/assets/59847260/12fa0774-c967-4155-a2bc-7dc9437fcc41)
