@@ -28,7 +28,7 @@ Currently supported architectures are:
 
  To start the build process is it enough to invoke the `make` command inside a local copy of the repository.
  ```
- ~ $ git clone clone https://github.com/dentproject/dentOS.git
+ ~ $ git clone https://github.com/dentproject/dentOS.git
  ~ $ cd dentOS
  ~ $ make docker
  ```
